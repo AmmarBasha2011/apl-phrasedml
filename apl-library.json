@@ -1,0 +1,20 @@
+{
+  "name": "phrasedml",
+  "package": "phrasedml",
+  "version": "1.0.0",
+  "title": "مكتبة phrasedml للغة APL",
+  "description": "مكتبة phrasedml للغة APL. كلمات عربية للغة APL تلف حزمة phrasedml.",
+  "entry": "phrasedml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "phrasedml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "phrasedml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-phrasedml"
+}
